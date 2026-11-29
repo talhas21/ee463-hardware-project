@@ -1,19 +1,8 @@
 ** Drc report for synchronous_buck.kicad_pcb **
-** Created on 2026-11-26T01:45:24 **
-** Report includes: Errors, Warnings **
+** Created on 2026-11-29T21:53:53 **
+** Report includes: Errors, Warnings, Exclusions **
 
-** Found 5 DRC violations **
-[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2500 mm; actual 0.1970 mm) (F.Cu)
-    Rule: board setup constraints; warning
-    @(166.5000 mm, 153.7000 mm): Pad 1 [GND] of NT1 on F.Cu
-    @(165.9500 mm, 153.1500 mm): Track [GND] on F.Cu, length 2.1500 mm
-[connection_width]: Copper connection too narrow (board setup constraints minimum connection width 0.2500 mm; actual 0.1263 mm) (F.Cu)
-    Rule: board setup constraints; warning
-    @(166.5000 mm, 153.7000 mm): Pad 1 [GND] of NT1 on F.Cu
-    @(162.8500 mm, 140.8000 mm): Zone 'POUR_SHUNT_GND_TOP' [GND] on F.Cu, priority 2
-[lib_footprint_mismatch]: Footprint 'DIP-8_W7.62mm_Socket' does not match copy in library 'Package_DIP'
-    Local override; warning
-    @(145.5000 mm, 142.5000 mm): Footprint U4
+** Found 2 DRC violations **
 [lib_footprint_mismatch]: Footprint 'RaspberryPi_Pico_Common_THT' does not match copy in library 'Module'
     Local override; warning
     @(86.5000 mm, 146.5000 mm): Footprint A1
