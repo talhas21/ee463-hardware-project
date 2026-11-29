@@ -239,7 +239,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon Technologies"
+		(property "MANUFACTURER" "Infineon Technologies"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -21225,7 +21225,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon Technologies"
+		(property "MANUFACTURER" "Infineon Technologies"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -25840,7 +25840,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Infineon Technologies"
+		(property "MANUFACTURER" "Infineon Technologies"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")

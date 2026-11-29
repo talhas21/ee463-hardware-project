@@ -12068,7 +12068,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer" "Infineon Technologies"
+		(property "MANUFACTURER" "Infineon Technologies"
 			(at 54.102 48.768 0)
 			(hide yes)
 			(show_name no)
@@ -17257,7 +17257,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer" "Infineon Technologies"
+		(property "MANUFACTURER" "Infineon Technologies"
 			(at 98.552 111.252 0)
 			(hide yes)
 			(show_name no)
@@ -20369,7 +20369,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Manufacturer" "Infineon Technologies"
+		(property "MANUFACTURER" "Infineon Technologies"
 			(at 98.552 79.502 0)
 			(hide yes)
 			(show_name no)

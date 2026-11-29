@@ -1,3 +1,7 @@
 
 # LTspice simulation outputs
 *.raw
+
+# Temporary office & KiCad lock files
+~$*
+*.lck
